@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.jpg" width="100%" alt="banner" />
+  <img src="assets/bannerr.jpg" width="100%" alt="banner" />
 </p>
 
 <table>
@@ -50,5 +50,5 @@
 </table>
 
 <p align="center">
-  <img src="assets/strip.jpg" width="100%" alt="" />
+  <img src="assets/stripp.jpg" width="100%" alt="" />
 </p>
