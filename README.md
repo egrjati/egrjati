@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/crosking.jfif" width="100%" height="80%" alt="banner" />
+  <img src="assets/banner.jpg" width="100%" alt="banner" />
 </p>
 
 <table>
