@@ -19,7 +19,7 @@
     <td width="68%" valign="middle">
       <b>Full Stack Developer n UI/UX Designer</b>
       <br/><br/>
-      Frontend dev based in Surabaya, Indonesia. I turn ideas into clean, responsive interfaces with <b>React</b>, <b>TypeScript</b>, <b>Next.js</b>, and <b>Tailwind CSS</b>.
+      Full Stack dev based in Surabaya, Indonesia. I turn ideas into clean, responsive interfaces with <b>React</b>, <b>TypeScript</b>, <b>Express</b>, <b>Next</b>, and <b>Tailwind CSS</b>.
       <br/><br/>
       Informatics grad (S.Kom, 2025) from <b>Universitas 17 Agustus 1945 Surabaya</b>.
       <br/><br/>
