@@ -19,7 +19,7 @@
     <td width="68%" valign="middle">
       <b>Full Stack Developer n UI/UX Designer</b>
       <br/><br/>
-      Full Stack Developer based in Surabaya, Indonesia. I build scalable web applications, crafting seamless experiences from frontend interfaces to backend systems using React, TypeScript, Next.js, Express, Prisma, and MySQL.
+      Full Stack Developer based in Surabaya, Indonesia, with a strong foundation in frontend development. I build responsive user interfaces and develop backend systems to create seamless web experiences.
       <br/><br/>
       Informatics grad (S.Kom, 2025) from <b>Universitas 17 Agustus 1945 Surabaya</b>.
       <br/><br/>
